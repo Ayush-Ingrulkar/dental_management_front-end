@@ -55,7 +55,7 @@ function LoginPage() {
           <Field label="Email"><input type="email" autoComplete="username" className={inputCls} value={email} onChange={(e) => setEmail(e.target.value)} /></Field>
           <Field label="Password"><input type="password" autoComplete="current-password" className={inputCls} value={password} onChange={(e) => setPassword(e.target.value)} /></Field>
           {error && <p role="alert" className="rounded-xl bg-destructive/10 px-4 py-3 text-sm text-destructive">{error}</p>}
-          <Button variant="clinic" className={`${btnPrimary} w-full py-3`} disabled={m.isPending}>{m.isPending ? "Signing in…" : "Sign in"}</Button>
+          <Button variant="default" className={`${btnPrimary} w-full py-3`} disabled={m.isPending}>{m.isPending ? "Signing in…" : "Sign in"}</Button>
           <div className="mt-6 text-center text-sm">
   <span className="text-muted-foreground">
     Don't have an account?{" "}
